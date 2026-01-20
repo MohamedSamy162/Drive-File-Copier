@@ -1,7 +1,13 @@
-# Credentials
+# Credentials & Secrets
 credentials/
+service-account.json
 *.json
 .env
+.env.local
+.env.production
+*.pem
+*.key
+secrets/
 
 # Python
 __pycache__/
